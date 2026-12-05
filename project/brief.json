@@ -1,0 +1,85 @@
+{
+  "project_name": "ÉLORA Odontologia",
+  "project_type": "site institucional multipágina + hub de especialidades",
+  "brand_signature": "Seu sorriso, nossa essência.",
+  "location_context": "Luís Eduardo Magalhães, Bahia, Brasil",
+  "purpose": "Projeto conceitual de portfólio/demonstração para apresentação a proprietários de clínicas odontológicas; não representa uma clínica real confirmada.",
+  "primary_conversions": [
+    "WhatsApp (número a confirmar)",
+    "agendamento (sistema/destino a confirmar)"
+  ],
+  "audience": "Pessoas que buscam atendimento odontológico em uma clínica com múltiplas especialidades; segmentos e personas detalhadas ainda precisam ser validados.",
+  "visual_direction": {
+    "palette": "branco, creme e verde",
+    "style": [
+      "premium",
+      "sofisticado",
+      "moderno",
+      "tecnológico",
+      "acolhedor",
+      "humano"
+    ]
+  },
+  "approved_story_concept": "A luz de um novo sorriso",
+  "approved_storyboard": [
+    {
+      "scene": 1,
+      "name": "A luz revela",
+      "headline": "Seu sorriso merece um cuidado que começa em você."
+    },
+    {
+      "scene": 2,
+      "name": "Um espaço para acolher",
+      "headline": "Um ambiente pensado para você se sentir bem."
+    },
+    {
+      "scene": 3,
+      "name": "Tecnologia a serviço do cuidado",
+      "headline": "Precisão, conhecimento e atenção em cada etapa."
+    },
+    {
+      "scene": 4,
+      "name": "O cuidado é humano",
+      "headline": "Cada pessoa tem uma história. Cada cuidado merece atenção."
+    },
+    {
+      "scene": 5,
+      "name": "A essência ÉLORA",
+      "headline": "Seu sorriso, nossa essência.",
+      "primary_cta": "Agendar atendimento",
+      "secondary_cta": "Conhecer nossas especialidades."
+    }
+  ],
+  "motion_preferences": {
+    "intensity": "3/4",
+    "effects": [
+      "Scroll Cinema",
+      "seções sticky",
+      "parallax suave",
+      "mask reveal",
+      "text split",
+      "crossfade",
+      "scroll reveal",
+      "microinterações"
+    ],
+    "requirements": [
+      "mobile",
+      "prefers-reduced-motion",
+      "fallback",
+      "performance",
+      "acessibilidade"
+    ]
+  },
+  "candidate_specialty_routes": [
+    "/especialidades/ortodontia",
+    "/especialidades/implantodontia",
+    "/especialidades/estetica-dental",
+    "/especialidades/clinica-geral",
+    "/especialidades/endodontia",
+    "/especialidades/periodontia"
+  ],
+  "status": "rodada 12 implementada: home reconstruída com direção editorial premium, fotografia contextual, FAQ estruturada e responsividade; auditoria estática aprovada; build, typecheck e QA visual pendentes por ausência de dependências no ambiente.",
+  "candidate_routes": [
+    "/faq"
+  ]
+}

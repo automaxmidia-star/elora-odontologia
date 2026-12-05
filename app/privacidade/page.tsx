@@ -1,0 +1,7 @@
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = { title: 'Privacidade', description: 'Informações sobre privacidade e dados pessoais no projeto demonstrativo ÉLORA Odontologia.', alternates: { canonical: '/privacidade' } };
+
+export default function Privacidade() {
+  return <main id="conteudo" className="inner-page"><section className="inner-hero"><div className="wrap"><p className="eyebrow">INFORMAÇÕES</p><h1>Privacidade e<br /><em>transparência.</em></h1><p>Esta página apresenta um aviso provisório sobre o funcionamento demonstrativo do contato. A política oficial da clínica deverá ser publicada antes do uso institucional.</p></div></section><section className="inner-content section-pad"><div className="wrap"><div className="notice"><strong>Política definitiva pendente:</strong> este site não mantém banco de dados nem armazena as mensagens digitadas no formulário. Quando o WhatsApp oficial estiver configurado, o nome, o assunto e a mensagem informados serão usados para preparar um texto e abrir o WhatsApp. Você poderá revisar o conteúdo antes de decidir enviá-lo. Ao confirmar o envio, os dados serão tratados também pelo WhatsApp, conforme as políticas do serviço. Não informe dados sensíveis ou detalhes clínicos desnecessários neste canal. Antes da publicação como site de uma clínica real, o responsável deverá identificar o controlador, as finalidades e bases legais do tratamento, os prazos de retenção, os direitos dos titulares e um canal oficial para solicitações de privacidade.</div></div></section></main>;
+}
